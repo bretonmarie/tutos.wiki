@@ -9,14 +9,14 @@ How to Passport
 * modifier src\main\resources\dspassport_general.properties et src\main\resources\database.properties (changer les liens sql et les trig
 * )
 * télécharger xampp ou wamp si pas déjà fait
-* * dans la BDD créer 2 BDD pour les présentes dans database.properties
-* * dans la BDD créer les 3 utilisateurs (all privilège)
-* * * database.username=iam
-* * * database.password=Passport1
-* * * database.username.admin=iam_admin
-* * * database.password.admin=Passport1
-* * * database.cas.username=cas
-* * * database.cas.password=Passport1
+dans la BDD créer 2 BDD pour les présentes dans database.properties
+dans la BDD créer les 3 utilisateurs (all privilège)
+database.username=iam
+database.password=Passport1
+database.username.admin=iam_admin
+database.password.admin=Passport1
+database.cas.username=cas
+database.cas.password=Passport1
 * Modifier la conf apache httpdSSL.conf
 
 * Demander les certificats <Mamadou.DIALLO@3ds.com> via https://vdevpassportdsy.dsy.ds/GenCert/create
